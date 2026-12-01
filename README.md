@@ -59,33 +59,9 @@
 
 ## ⚡ Tech Stack
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,react&perline=8" alt="Programming and Frontend Technologies" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,spring,postgres,mongodb,mysql,firebase&perline=8" alt="Backend and Database Technologies" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,aws,vercel&perline=8" alt="Developer Tools and Cloud Technologies" />
-  </a>
-</p>
-
-<p align="center">
-
 `OpenAI API` • `Prompt Engineering` • `NumPy` • `Pandas` • `Scikit-learn`
 
 `LangChain` • `RAG` • `Vector Databases` • `Machine Learning`
-
-</p>
-
----
 
 ## 🚀 Featured Projects
 
