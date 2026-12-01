@@ -59,12 +59,15 @@
 
 ## ⚡ Tech Stack
 
-`OpenAI API` • `Prompt Engineering` • `NumPy` • `Pandas` • `Scikit-learn`
-
-`LangChain` • `RAG` • `Vector Databases` • `Machine Learning`
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python`, `Java`, `JavaScript`, `TypeScript`, `SQL` |
+| **AI & ML** | `OpenAI API`, `LangChain`, `Scikit-learn`, `Pandas`, `NumPy` |
+| **Backend** | `FastAPI`, `Spring Boot` |
+| **Frontend** | `React` |
+| **Data & Vector Stores** | `PostgreSQL`, `Drizzle ORM`, `FAISS` |
 
 ## 🚀 Featured Projects
-
 ### 📚 Learning Management & Academic Automation System
 
 A full-stack student platform featuring a **voice-interactive AI mock interviewer, webcam proctoring, and LaTeX resume compiler**.
