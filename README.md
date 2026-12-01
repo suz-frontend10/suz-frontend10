@@ -27,7 +27,6 @@
 
 ## 👨‍💻 About Me
 
-* 🎓 **Computer Science Engineering** student @ **Aditya University**
 * Aspiring **AI Engineer** focused on Python and intelligent application development
 * Exploring **LLMs • RAG • Embeddings • Vector Databases • AI Agents**
 * Building **AI-powered & full-stack applications**
@@ -114,14 +113,6 @@ A full-stack student platform featuring a **voice-interactive AI mock interviewe
 
 ---
 
-### 📄 Resume Generation Microservice
-
-A dedicated **Java Spring Boot microservice** for asynchronously generating and compiling LaTeX resumes, designed as a decoupled component of the academic platform.
-
-**Tech:** `Java` `Spring Boot` `LaTeX` `Microservices`
-
----
-
 ### 🌐 Personal Developer Portfolio
 
 A minimalist, responsive developer portfolio built to showcase my **software engineering projects, technical capabilities, and active learning roadmap**.
@@ -142,22 +133,6 @@ A minimalist, responsive developer portfolio built to showcase my **software eng
     <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-3D59A1?style=for-the-badge&logo=vercel&logoColor=C0CAF5" alt="Visit Portfolio" />
   </a>
 </p>
-
----
-
-## 🧠 Currently Learning
-
-<p align="center">
-
-🐍 **FastAPI** → 🔗 **LangChain** → 📚 **RAG** → 🤖 **AI Agents**
-
-🔎 **Vector Databases** → 🤗 **Hugging Face** → 🐳 **Docker** → ☁️ **AWS**
-
-🏗️ **System Design** → 🚀 **Production AI Engineering**
-
-</p>
-
-My current learning roadmap focuses on building **production-ready AI applications**, from Python APIs and LLM-powered applications to RAG, agents, vector databases, deployment, and scalable system design.
 
 ---
 
