@@ -1,27 +1,25 @@
-# Hey, I'm Susanna Hebzibah
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=34&duration=3000&pause=1000&color=00E7FF&center=true&vCenter=true&width=900&lines=Susanna+Hebzibah;Aspiring+AI+Engineer+%7C+Content+Creator;Python+%7C+LLMs+%7C+RAG+%7C+AI+Agents" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=130&section=header&text=Susanna%20Hebzibah&fontSize=50&fontColor=7AA2F7&fontAlignY=45&desc=Aspiring%20AI%20Engineer%20%7C%20Python%20%E2%80%A2%20LLMs%20%E2%80%A2%20RAG%20%E2%80%A2%20AI%20Agents&descSize=16&descColor=A9B1D6&descAlignY=75" alt="Susanna Hebzibah" />
 </p>
 
 <p align="center">
   <a href="https://github.com/suz-frontend10">
-    <img src="https://komarev.com/ghpvc/?username=suz-frontend10&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=suz-frontend10&style=for-the-badge&color=3D59A1&label=PROFILE+VIEWS" alt="Profile Views" />
   </a>
   <a href="https://github.com/suz-frontend10?tab=followers">
-    <img src="https://img.shields.io/github/followers/suz-frontend10?style=for-the-badge&color=0ea5e9&label=FOLLOWERS" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/suz-frontend10?style=for-the-badge&color=24283B&labelColor=1A1B27&label=FOLLOWERS" alt="GitHub Followers" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://portfolio-website-suzy.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-00E7FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-3D59A1?style=for-the-badge&logo=vercel&logoColor=C0CAF5" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/susanna-hebzibah-posupo">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-24283B?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/suzycoreeeeee/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-414868?style=for-the-badge&logo=instagram&logoColor=BB9AF7" alt="Instagram" />
   </a>
 </p>
 
@@ -43,19 +41,19 @@
 ## 🤖 AI Engineering Focus
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LLMs-8B5CF6?style=for-the-badge" alt="LLMs" />
-  <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/Embeddings-0066CC?style=for-the-badge" alt="Embeddings" />
-  <img src="https://img.shields.io/badge/Vector%20Databases-00A67E?style=for-the-badge" alt="Vector Databases" />
-  <img src="https://img.shields.io/badge/AI%20Agents-6C63FF?style=for-the-badge" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LLMs-3D59A1?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-2E3C64?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/Embeddings-24283B?style=for-the-badge" alt="Embeddings" />
+  <img src="https://img.shields.io/badge/Vector%20Databases-3B6978?style=for-the-badge" alt="Vector Databases" />
+  <img src="https://img.shields.io/badge/AI%20Agents-414868?style=for-the-badge" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/LangChain-1A1B27?style=for-the-badge" alt="LangChain" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-412991?style=for-the-badge" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/Generative%20AI-FF4B4B?style=for-the-badge" alt="Generative AI" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-414868?style=for-the-badge" alt="Prompt Engineering" />
+  <img src="https://img.shields.io/badge/Generative%20AI-3D59A1?style=for-the-badge" alt="Generative AI" />
+  <img src="https://img.shields.io/badge/FastAPI-2E3C64?style=for-the-badge&logo=fastapi&logoColor=7DCFFF" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-24283B?style=for-the-badge" alt="Machine Learning" />
 </p>
 
 ---
@@ -110,7 +108,7 @@ A full-stack student platform featuring a **voice-interactive AI mock interviewe
 
 <p align="center">
   <a href="https://learninloop.vercel.app/login">
-    <img src="https://img.shields.io/badge/Live%20Portal-Visit%20LearnInLoop-00E7FF?style=for-the-badge&logo=vercel&logoColor=black" alt="LearnInLoop Live Portal" />
+    <img src="https://img.shields.io/badge/Live%20Portal-Visit%20LearnInLoop-3D59A1?style=for-the-badge&logo=vercel&logoColor=C0CAF5" alt="LearnInLoop Live Portal" />
   </a>
 </p>
 
@@ -141,7 +139,7 @@ A minimalist, responsive developer portfolio built to showcase my **software eng
 
 <p align="center">
   <a href="https://portfolio-website-suzy.vercel.app/">
-    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-00E7FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Visit Portfolio" />
+    <img src="https://img.shields.io/badge/Visit%20My%20Portfolio-3D59A1?style=for-the-badge&logo=vercel&logoColor=C0CAF5" alt="Visit Portfolio" />
   </a>
 </p>
 
@@ -186,7 +184,7 @@ My current learning roadmap focuses on building **production-ready AI applicatio
                                │
                               LLMs
                                │
-                         Python 🐍
+                            Python
                                │
                      Backend Engineering
                                │
@@ -197,39 +195,12 @@ My current learning roadmap focuses on building **production-ready AI applicatio
 
 ---
 
-🎥 Content Creator
+## 🎥 Content Creator
 
-A little tech, a little chaos, and a lot of me.
+*A little tech, a little chaos, and a lot of me.*
 
-I make content around things I’m learning, things I find interesting, and the random thoughts that make me laugh  basically, whatever feels worth sharing.
-## 📊 GitHub Stats
+I make content around things I’m learning, things I find interesting, and the random thoughts that make me laugh — basically, whatever feels worth sharing.
 
-<p align="center">
-  <a href="https://github.com/suz-frontend10">
-    <img
-      width="495"
-      height="180"
-      src="https://github-readme-stats.vercel.app/api?username=suz-frontend10&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
-      alt="Susanna's GitHub Stats"
-    />
-  </a>
-  <a href="https://github.com/suz-frontend10">
-    <img
-      width="495"
-      height="180"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=suz-frontend10&layout=compact&theme=tokyonight&hide_border=true&card_width=495"
-      alt="Top Languages"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <img
-    width="495"
-    src="https://streak-stats.demolab.com?user=suz-frontend10&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-</p>
 ---
 
 ## 🌐 Connect With Me
@@ -244,7 +215,7 @@ I make content around things I’m learning, things I find interesting, and the 
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/suzycoreeeeee/">
-    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="50" alt="Instagram" />
+    <img src="https://cdn.simpleicons.org/instagram/BB9AF7" width="50" alt="Instagram" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://portfolio-website-suzy.vercel.app/">
@@ -254,16 +225,16 @@ I make content around things I’m learning, things I find interesting, and the 
 
 <p align="center">
   <a href="mailto:susanna.posupo@gmail.com">
-    <img src="https://img.shields.io/badge/Email-susanna.posupo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-susanna.posupo%40gmail.com-24283B?style=for-the-badge&logo=gmail&logoColor=7AA2F7" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/susanna-hebzibah-posupo">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-3D59A1?style=for-the-badge&logo=linkedin&logoColor=C0CAF5" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/suzycoreeeeee/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-414868?style=for-the-badge&logo=instagram&logoColor=BB9AF7" alt="Instagram" />
   </a>
   <a href="https://portfolio-website-suzy.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-00E7FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-2E3C64?style=for-the-badge&logo=vercel&logoColor=7DCFFF" alt="Portfolio" />
   </a>
 </p>
 
